@@ -28,8 +28,3 @@ Não devemos fazer `carrinho.push(item)` porque isso altera o mesmo array que j�
 
 Ao usar `[...carrinho, item]`, criamos um novo array, preservando o anterior e garantindo uma nova referência. O React consegue detectar essa mudança, re-renderizar os componentes dependentes e manter o estado mais previsível e imutável.
 
-## Link do repositório
-
-Após criar/publicar o repositório no GitHub, substitua o endereço abaixo pelo link real:
-
-`https://github.com/SEU_USUARIO/entregavel-3`
