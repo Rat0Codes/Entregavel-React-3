@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>Formulário de checkout | React</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { ink: '#07111f', cyanx: '#36d6d3', coral: '#ff8566' },
+            boxShadow: { glow: '0 0 40px rgba(54, 214, 211, .16)' }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-ink text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
